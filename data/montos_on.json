@@ -1,11 +1,21 @@
 {
-"generado": "2026-11-12",
+"generado": "2026-11-30",
 "fuentes": {
 "ficha": "https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/bnown/fichatecnica/especies/general",
 "tablero": "https://tablero.bymaeduca.com.ar/",
 "manual": "datos/montos_on.csv"
 },
 "items": {
+"AE38": {
+"vn": 12324977546.0,
+"residual": 12324977546.0,
+"emisor": "Gobierno Nacional",
+"isin": "ARARGE3209U2",
+"vto": "2038-01-09",
+"symbol": "AE38",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
 "AEC2O": {
 "vn": 121990601.0,
 "residual": 60995300.5,
@@ -14,7 +24,7 @@
 "vto": "2027-08-30",
 "symbol": "AEC2O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "AEC3O": {
 "vn": 50000000.0,
@@ -24,7 +34,7 @@
 "vto": "2028-08-06",
 "symbol": "AEC3O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 50000000.0
 },
 "AERBO": {
@@ -35,7 +45,7 @@
 "vto": "2026-12-15",
 "symbol": "AERBO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 28756612.0
 },
 "AERDO": {
@@ -58,7 +68,7 @@
 "vto": "2027-02-06",
 "symbol": "AFCJO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "AFCLO": {
 "vn": 30544114.0,
@@ -68,7 +78,7 @@
 "vto": "2027-08-06",
 "symbol": "AFCLO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "AFCMO": {
 "vn": 20346573.0,
@@ -78,7 +88,7 @@
 "vto": "2027-04-17",
 "symbol": "AFCMO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 20346573.0
 },
 "AFCOO": {
@@ -89,7 +99,7 @@
 "vto": "2027-10-24",
 "symbol": "AFCOO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 13016076.0
 },
 "AFCPO": {
@@ -100,7 +110,7 @@
 "vto": "2028-06-05",
 "symbol": "AFCPO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "AFCQO": {
 "vn": 55186382.0,
@@ -110,7 +120,7 @@
 "vto": "",
 "symbol": "AFCQO",
 "fuente": "tablero",
-"fecha": "2026-11-12",
+"fecha": "2026-11-30",
 "mto_tablero": 55186382.0
 },
 "AFCRO": {
@@ -121,7 +131,87 @@
 "vto": "2027-08-26",
 "symbol": "AFCRO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
+},
+"AL29": {
+"vn": 1394901484.0,
+"residual": 836940890.4,
+"emisor": "Gobierno Nacional",
+"isin": "ARARGE3209Y4",
+"vto": "2029-07-09",
+"symbol": "AL29",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"AL30": {
+"vn": 13102738119.0,
+"residual": 8385752396.16,
+"emisor": "Gobierno Nacional",
+"isin": "ARARGE3209S6",
+"vto": "2030-07-09",
+"symbol": "AL30",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"AL35": {
+"vn": 20243999549.0,
+"residual": 20243999549.0,
+"emisor": "Gobierno Nacional",
+"isin": "ARARGE3209T4",
+"vto": "2035-07-09",
+"symbol": "AL35",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"AL41": {
+"vn": 1542233749.0,
+"residual": 1542233749.0,
+"emisor": "Gobierno Nacional",
+"isin": "ARARGE3209V0",
+"vto": "2041-07-09",
+"symbol": "AL41",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"AN29": {
+"vn": 1000000000.0,
+"residual": 1000000000.0,
+"emisor": "Gobierno Nacional",
+"isin": "AR0963787574",
+"vto": "2029-11-30",
+"symbol": "AN29",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"AO27": {
+"vn": 2000370497.0,
+"residual": 2000370497.0,
+"emisor": "Gobierno Nacional",
+"isin": "AR0676997536",
+"vto": "2027-10-29",
+"symbol": "AO27",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"AO28": {
+"vn": 2000369685.0,
+"residual": 2000369685.0,
+"emisor": "Gobierno Nacional",
+"isin": "AR0474258297",
+"vto": "2028-10-31",
+"symbol": "AO28",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"AO29": {
+"vn": 1225915864.0,
+"residual": 1225915864.0,
+"emisor": "Gobierno Nacional",
+"isin": "AR0550263393",
+"vto": "2029-10-31",
+"symbol": "AO29",
+"fuente": "ficha",
+"fecha": "2026-11-30"
 },
 "ARC1O": {
 "vn": 272949631.0,
@@ -131,15 +221,15 @@
 "vto": "2031-08-01",
 "symbol": "ARC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 272949631.0
 },
 "BA37D": {
 "vn": 6319816652.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Provincia de Buenos Aires",
+"isin": "XS2385150334",
+"vto": "2037-09-01",
 "symbol": "BA37D",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -154,7 +244,7 @@
 "vto": "2029-06-23",
 "symbol": "BACGO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 530000000.0
 },
 "BACHO": {
@@ -165,15 +255,15 @@
 "vto": "2031-01-28",
 "symbol": "BACHO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 400000000.0
 },
 "BB37D": {
 "vn": 777634375.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Provincia de Buenos Aires",
+"isin": "XS2385151738",
+"vto": "2037-09-01",
 "symbol": "BB37D",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -183,9 +273,9 @@
 "BDC33": {
 "vn": 600000000.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Ciudad Autónoma de Buenos Aires",
+"isin": "XS3237223311",
+"vto": "2033-11-26",
 "symbol": "BDC33",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -195,9 +285,9 @@
 "BDC36": {
 "vn": 500000000.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Ciudad Autónoma de Buenos Aires",
+"isin": "USP1911JAE75",
+"vto": "2036-05-13",
 "symbol": "BDC36",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -212,7 +302,7 @@
 "vto": "2026-12-05",
 "symbol": "BF39O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 50000000.0
 },
 "BF40O": {
@@ -223,7 +313,7 @@
 "vto": "2027-08-27",
 "symbol": "BF40O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 36503161.0
 },
 "BF44O": {
@@ -234,7 +324,7 @@
 "vto": "2028-05-08",
 "symbol": "BF44O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 48018887.0
 },
 "BF45O": {
@@ -245,7 +335,7 @@
 "vto": "2027-05-08",
 "symbol": "BF45O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 25072002.0
 },
 "BF48O": {
@@ -256,7 +346,7 @@
 "vto": "2028-01-24",
 "symbol": "BF48O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 42074070.0
 },
 "BF49O": {
@@ -267,7 +357,7 @@
 "vto": "2027-07-24",
 "symbol": "BF49O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "BF50O": {
 "vn": 58729484.0,
@@ -277,18 +367,7 @@
 "vto": "2028-07-24",
 "symbol": "BF50O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
-},
-"BGC4O": {
-"vn": 47221934.0,
-"residual": 47221934.0,
-"emisor": "BANCO PATAGONIA S.A.",
-"isin": "AR0401371130",
-"vto": "2026-11-13",
-"symbol": "BGC4O",
-"fuente": "ficha",
-"fecha": "2026-11-10",
-"mto_tablero": 47221934.0
+"fecha": "2026-11-30"
 },
 "BGC5O": {
 "vn": 39338295.0,
@@ -298,7 +377,7 @@
 "vto": "2027-09-25",
 "symbol": "BGC5O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "BGC6O": {
 "vn": 16434376.0,
@@ -308,7 +387,7 @@
 "vto": "2028-09-25",
 "symbol": "BGC6O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "BPCTO": {
 "vn": 5013156.0,
@@ -318,7 +397,7 @@
 "vto": "2027-08-26",
 "symbol": "BPCTO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 5013156.0
 },
 "BPCUO": {
@@ -329,7 +408,7 @@
 "vto": "2026-12-04",
 "symbol": "BPCUO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 27307959.0
 },
 "BPCVO": {
@@ -340,7 +419,7 @@
 "vto": "2027-05-05",
 "symbol": "BPCVO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 20142407.0
 },
 "BPCWD": {
@@ -351,7 +430,7 @@
 "vto": "2028-08-07",
 "symbol": "BPCWD",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "BPCXD": {
 "vn": 46625144.0,
@@ -361,7 +440,67 @@
 "vto": "2027-08-07",
 "symbol": "BPCXD",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
+},
+"BPOA7": {
+"vn": 115439794.0,
+"residual": 115439794.0,
+"emisor": "Banco Central de la República Argentina",
+"isin": "AR0684877571",
+"vto": "2027-10-31",
+"symbol": "BPOA7",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"BPOA8": {
+"vn": 281725850.0,
+"residual": 281725850.0,
+"emisor": "Banco Central de la República Argentina",
+"isin": "AR0029227748",
+"vto": "2028-10-31",
+"symbol": "BPOA8",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"BPOB7": {
+"vn": 941046006.0,
+"residual": 941046006.0,
+"emisor": "Banco Central de la República Argentina",
+"isin": "AR0772251226",
+"vto": "2027-10-31",
+"symbol": "BPOB7",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"BPOB8": {
+"vn": 563451700.0,
+"residual": 563451700.0,
+"emisor": "Banco Central de la República Argentina",
+"isin": "AR0868821510",
+"vto": "2028-10-31",
+"symbol": "BPOB8",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"BPOC7": {
+"vn": 1494011529.0,
+"residual": 1494011529.0,
+"emisor": "Banco Central de la República Argentina",
+"isin": "AR0763285209",
+"vto": "2027-10-31",
+"symbol": "BPOC7",
+"fuente": "ficha",
+"fecha": "2026-11-30"
+},
+"BPOD7": {
+"vn": 1494011529.0,
+"residual": 1494011529.0,
+"emisor": "Banco Central de la República Argentina",
+"isin": "AR0314171247",
+"vto": "2027-10-31",
+"symbol": "BPOD7",
+"fuente": "ficha",
+"fecha": "2026-11-30"
 },
 "BVCRO": {
 "vn": 10891553.0,
@@ -371,8 +510,20 @@
 "vto": "2027-01-15",
 "symbol": "BVCRO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 10891553.0
+},
+"BVCVO": {
+"vn": 20518672.0,
+"residual": null,
+"emisor": "BANCO DE SERVICIOS Y TRANSACCIONES S.A.U.",
+"isin": "AR0413285237",
+"vto": "",
+"symbol": "BVCVO",
+"fuente": "manual",
+"fecha": "2026-11-25",
+"url": "Aviso de Resultados MAE 13/07/2026",
+"nota": "VN a emitirse Clase XXIX"
 },
 "BY34O": {
 "vn": 70443312.0,
@@ -382,7 +533,7 @@
 "vto": "2028-08-31",
 "symbol": "BY34O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 70443312.0
 },
 "BYCHO": {
@@ -393,19 +544,18 @@
 "vto": "2028-10-10",
 "symbol": "BYCHO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 325000000.0
 },
 "BYCWO": {
 "vn": 144323518.0,
-"residual": 144323518.0,
+"residual": 0.0,
 "emisor": "BANCO DE GALICIA Y BUENOS AIRES S.A.",
 "isin": "AR0098652693",
 "vto": "2026-11-30",
 "symbol": "BYCWO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
-"mto_tablero": 144323518.0
+"fecha": "2026-11-30"
 },
 "BYCXO": {
 "vn": 71863952.0,
@@ -415,7 +565,7 @@
 "vto": "2026-12-30",
 "symbol": "BYCXO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 71863952.0
 },
 "BYY2O": {
@@ -426,7 +576,7 @@
 "vto": "2028-06-05",
 "symbol": "BYY2O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "BYY3O": {
 "vn": 36728372.0,
@@ -436,7 +586,7 @@
 "vto": "2027-12-05",
 "symbol": "BYY3O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 36728372.0
 },
 "BYZ1O": {
@@ -447,7 +597,7 @@
 "vto": "2027-08-02",
 "symbol": "BYZ1O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "BYZ2O": {
 "vn": 66446676.0,
@@ -457,7 +607,7 @@
 "vto": "2029-07-30",
 "symbol": "BYZ2O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "CAC5O": {
 "vn": 188801600.0,
@@ -467,7 +617,7 @@
 "vto": "2028-08-25",
 "symbol": "CAC5O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 188801600.0
 },
 "CACBO": {
@@ -478,7 +628,7 @@
 "vto": "2028-06-17",
 "symbol": "CACBO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 45097020.0
 },
 "CACDO": {
@@ -489,18 +639,20 @@
 "vto": "2029-06-04",
 "symbol": "CACDO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 70905879.0
 },
-"CIC7O": {
-"vn": 17014797.0,
-"residual": 17014797.0,
-"emisor": "CNH Industrial Capital Argentina S.A.",
-"isin": "AR0687434818",
-"vto": "2026-11-12",
-"symbol": "CIC7O",
-"fuente": "ficha",
-"fecha": "2026-11-10"
+"CACEO": {
+"vn": 105950798.0,
+"residual": null,
+"emisor": "CAPEX S.A.",
+"isin": "AR0388712082",
+"vto": "2030-11-18",
+"symbol": "CACEO",
+"fuente": "manual",
+"fecha": "2026-11-20",
+"url": "Aviso de Resultados MAE 16/11/2026",
+"nota": "VN a emitirse Clase XIII"
 },
 "CIC8O": {
 "vn": 11056884.0,
@@ -510,7 +662,7 @@
 "vto": "2028-11-12",
 "symbol": "CIC8O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 11056884.0
 },
 "CIC9O": {
@@ -532,7 +684,7 @@
 "vto": "2028-06-03",
 "symbol": "CICAO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 56429788.0
 },
 "CICBO": {
@@ -543,7 +695,7 @@
 "vto": "2029-02-09",
 "symbol": "CICBO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 46506336.0
 },
 "CICDO": {
@@ -566,7 +718,7 @@
 "vto": "2034-12-10",
 "symbol": "CLI1O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "CLSIO": {
 "vn": 200000000.0,
@@ -576,14 +728,14 @@
 "vto": "2031-12-10",
 "symbol": "CLSIO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "CO32": {
 "vn": 725000000.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Provincia de Córdoba",
+"isin": "USP79171AG28",
+"vto": "2032-07-02",
 "symbol": "CO32",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -593,9 +745,9 @@
 "CO35": {
 "vn": 800000000.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Provincia de Córdoba",
+"isin": "USP79171AH01",
+"vto": "2035-02-03",
 "symbol": "CO35",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -610,7 +762,7 @@
 "vto": "2029-08-10",
 "symbol": "COC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "CP36O": {
 "vn": 40060771.0,
@@ -620,7 +772,7 @@
 "vto": "2027-10-10",
 "symbol": "CP36O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 68262474.0
 },
 "CP37O": {
@@ -631,7 +783,7 @@
 "vto": "2027-03-10",
 "symbol": "CP37O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "CP38O": {
 "vn": 500000000.0,
@@ -641,7 +793,7 @@
 "vto": "2030-11-28",
 "symbol": "CP38O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 300000000.0
 },
 "CP40O": {
@@ -652,7 +804,7 @@
 "vto": "2028-03-09",
 "symbol": "CP40O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 55197497.0
 },
 "CP41O": {
@@ -663,7 +815,7 @@
 "vto": "2029-09-07",
 "symbol": "CP41O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 83573632.0
 },
 "CS44O": {
@@ -686,7 +838,7 @@
 "vto": "2028-11-15",
 "symbol": "CS47O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 64417023.0
 },
 "CS48O": {
@@ -697,7 +849,7 @@
 "vto": "2028-07-11",
 "symbol": "CS48O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 43656188.0
 },
 "CS49O": {
@@ -720,7 +872,7 @@
 "vto": "2029-03-10",
 "symbol": "CS50O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 70381079.0
 },
 "CS51O": {
@@ -731,7 +883,7 @@
 "vto": "2027-01-20",
 "symbol": "CS51O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 46778518.0
 },
 "CS52O": {
@@ -742,7 +894,7 @@
 "vto": "2028-04-30",
 "symbol": "CS52O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 41201813.0
 },
 "CS53O": {
@@ -753,7 +905,7 @@
 "vto": "2030-04-30",
 "symbol": "CS53O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 22998047.0
 },
 "CWC6O": {
@@ -764,7 +916,7 @@
 "vto": "2027-10-30",
 "symbol": "CWC6O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 22000000.0
 },
 "CWCAO": {
@@ -775,7 +927,7 @@
 "vto": "2029-09-03",
 "symbol": "CWCAO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "DEC2O": {
 "vn": 19511083.0,
@@ -785,7 +937,7 @@
 "vto": "2027-02-24",
 "symbol": "DEC2O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 22492616.0
 },
 "DEC4O": {
@@ -796,7 +948,7 @@
 "vto": "2028-07-03",
 "symbol": "DEC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 11012458.0
 },
 "DHSMO": {
@@ -807,7 +959,7 @@
 "vto": "2027-05-28",
 "symbol": "DHSMO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "DHSOO": {
 "vn": 24821536.0,
@@ -817,7 +969,7 @@
 "vto": "2027-08-18",
 "symbol": "DHSOO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "DHSPO": {
 "vn": 30881342.0,
@@ -827,7 +979,7 @@
 "vto": "2027-09-28",
 "symbol": "DHSPO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "DKC1O": {
 "vn": 20065298.0,
@@ -837,24 +989,13 @@
 "vto": "2028-09-28",
 "symbol": "DKC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "DN1AO": {
 "vn": null,
 "fuente": "duplicado",
 "de": "DNCAO",
 "fecha": "2026-10-28"
-},
-"DNC3O": {
-"vn": 82324530.0,
-"residual": 82324530.0,
-"emisor": "EMPRESA DISTRIB. Y COMERCIALZADORA NORTE S.A. (EDENOR S.A.)",
-"isin": "AR0140482933",
-"vto": "2026-11-22",
-"symbol": "DNC3O",
-"fuente": "ficha",
-"fecha": "2026-11-10",
-"mto_tablero": 95762688.0
 },
 "DNC5O": {
 "vn": 70097400.0,
@@ -864,7 +1005,7 @@
 "vto": "2028-08-05",
 "symbol": "DNC5O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 81920187.0
 },
 "DNC7O": {
@@ -875,7 +1016,7 @@
 "vto": "2030-10-24",
 "symbol": "DNC7O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 135000000.0
 },
 "DNCAO": {
@@ -886,7 +1027,7 @@
 "vto": "2033-04-28",
 "symbol": "DNCAO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 750000000.0
 },
 "DNCBO": {
@@ -897,7 +1038,7 @@
 "vto": "2029-07-03",
 "symbol": "DNCBO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 313462519.0
 },
 "DQS1L": {
@@ -908,7 +1049,7 @@
 "vto": "2027-08-27",
 "symbol": "DQS1L",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "EAC3O": {
 "vn": 21376563.0,
@@ -918,7 +1059,7 @@
 "vto": "2028-12-20",
 "symbol": "EAC3O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 21376563.0
 },
 "EAC4O": {
@@ -929,7 +1070,7 @@
 "vto": "2036-06-16",
 "symbol": "EAC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 400000000.0
 },
 "EMC1O": {
@@ -940,7 +1081,7 @@
 "vto": "2027-07-04",
 "symbol": "EMC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 59556688.0
 },
 "EOC1O": {
@@ -951,7 +1092,7 @@
 "vto": "2028-02-28",
 "symbol": "EOC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "FO4AO": {
 "vn": 20921198.0,
@@ -961,7 +1102,7 @@
 "vto": "2027-07-20",
 "symbol": "FO4AO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 20921198.0
 },
 "FPC1O": {
@@ -972,7 +1113,7 @@
 "vto": "2028-02-10",
 "symbol": "FPC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "FYC1O": {
 "vn": 15000000.0,
@@ -982,14 +1123,14 @@
 "vto": "2202-10-11",
 "symbol": "FYC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "GD29": {
 "vn": 2620524443.0,
 "residual": null,
 "emisor": "Gobierno Nacional",
-"isin": "",
-"vto": "",
+"isin": "US040114HX11",
+"vto": "2029-07-09",
 "symbol": "GD29",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -1000,8 +1141,8 @@
 "vn": 13587430959.0,
 "residual": null,
 "emisor": "Gobierno Nacional",
-"isin": "",
-"vto": "",
+"isin": "US040114HS26",
+"vto": "2030-07-09",
 "symbol": "GD30",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -1012,8 +1153,8 @@
 "vn": 20501717804.0,
 "residual": null,
 "emisor": "Gobierno Nacional",
-"isin": "",
-"vto": "",
+"isin": "US040114HT09",
+"vto": "2035-07-09",
 "symbol": "GD35",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -1024,8 +1165,8 @@
 "vn": 11405065289.0,
 "residual": null,
 "emisor": "Gobierno Nacional",
-"isin": "",
-"vto": "",
+"isin": "US040114HU71",
+"vto": "2038-01-09",
 "symbol": "GD38",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -1036,8 +1177,8 @@
 "vn": 10482111279.0,
 "residual": null,
 "emisor": "Gobierno Nacional",
-"isin": "",
-"vto": "",
+"isin": "US040114HV54",
+"vto": "2041-07-09",
 "symbol": "GD41",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -1048,8 +1189,8 @@
 "vn": 2091997126.0,
 "residual": null,
 "emisor": "Gobierno Nacional",
-"isin": "",
-"vto": "",
+"isin": "US040114HW38",
+"vto": "2046-07-09",
 "symbol": "GD46",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -1064,7 +1205,7 @@
 "vto": "2027-03-08",
 "symbol": "GN43O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 20697951.0
 },
 "GN47O": {
@@ -1075,7 +1216,7 @@
 "vto": "2028-10-17",
 "symbol": "GN47O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 48349695.0
 },
 "GN48O": {
@@ -1086,7 +1227,7 @@
 "vto": "2028-03-05",
 "symbol": "GN48O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 27760264.0
 },
 "GN49O": {
@@ -1097,7 +1238,7 @@
 "vto": "2033-12-02",
 "symbol": "GN49O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 400000000.0
 },
 "GN50O": {
@@ -1120,7 +1261,7 @@
 "vto": "2027-09-02",
 "symbol": "GNCXO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "GOC4O": {
 "vn": 14949364.0,
@@ -1130,7 +1271,7 @@
 "vto": "2030-10-28",
 "symbol": "GOC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "GYC4O": {
 "vn": 22278429.0,
@@ -1140,7 +1281,7 @@
 "vto": "2027-10-30",
 "symbol": "GYC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 22278429.0
 },
 "GYC5O": {
@@ -1151,19 +1292,8 @@
 "vto": "2027-09-05",
 "symbol": "GYC5O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 15000000.0
-},
-"HBCDO": {
-"vn": 34407562.0,
-"residual": 34407562.0,
-"emisor": "BANCO HIPOTECARIO S.A.",
-"isin": "AR0151686091",
-"vto": "2026-11-20",
-"symbol": "HBCDO",
-"fuente": "ficha",
-"fecha": "2026-11-10",
-"mto_tablero": 34407562.0
 },
 "HBCFO": {
 "vn": 28717734.0,
@@ -1173,7 +1303,7 @@
 "vto": "2027-02-23",
 "symbol": "HBCFO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "HBCGO": {
 "vn": 25982821.0,
@@ -1183,14 +1313,14 @@
 "vto": "2027-08-24",
 "symbol": "HBCGO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "HBCHO": {
 "vn": 34777505.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "BANCO HIPOTECARIO S.A.",
+"isin": "AR0620710142",
+"vto": "2027-11-04",
 "symbol": "HBCHO",
 "fuente": "manual",
 "fecha": "2026-11-12",
@@ -1200,9 +1330,9 @@
 "HBCIO": {
 "vn": 7216614.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "BANCO HIPOTECARIO S.A.",
+"isin": "AR0653020237",
+"vto": "2028-11-04",
 "symbol": "HBCIO",
 "fuente": "manual",
 "fecha": "2026-11-12",
@@ -1217,7 +1347,7 @@
 "vto": "2028-10-21",
 "symbol": "HJCGO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "HJCHO": {
 "vn": 50000000.0,
@@ -1227,7 +1357,7 @@
 "vto": "2028-01-17",
 "symbol": "HJCHO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 50000000.0
 },
 "HJCIO": {
@@ -1238,7 +1368,7 @@
 "vto": "2027-05-27",
 "symbol": "HJCIO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 68370203.0
 },
 "HJCJO": {
@@ -1249,7 +1379,7 @@
 "vto": "2027-07-25",
 "symbol": "HJCJO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 56168000.0
 },
 "HJCKO": {
@@ -1260,7 +1390,7 @@
 "vto": "2029-01-16",
 "symbol": "HJCKO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 80000000.0
 },
 "HJCLO": {
@@ -1271,7 +1401,7 @@
 "vto": "2028-12-08",
 "symbol": "HJCLO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 80000000.0
 },
 "HJCMO": {
@@ -1282,7 +1412,7 @@
 "vto": "2029-03-28",
 "symbol": "HJCMO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "HVS1O": {
 "vn": 18534790.0,
@@ -1292,7 +1422,7 @@
 "vto": "2028-07-08",
 "symbol": "HVS1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 18534790.0
 },
 "ICC6O": {
@@ -1303,7 +1433,7 @@
 "vto": "2027-05-22",
 "symbol": "ICC6O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "ICC9O": {
 "vn": 42347370.0,
@@ -1313,7 +1443,7 @@
 "vto": "2027-08-28",
 "symbol": "ICC9O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "IES1M": {
 "vn": 20000000.0,
@@ -1323,7 +1453,7 @@
 "vto": "2027-08-10",
 "symbol": "IES1M",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "IRCFO": {
 "vn": 103292263.0,
@@ -1333,7 +1463,7 @@
 "vto": "2028-06-22",
 "symbol": "IRCFO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 171202815.0
 },
 "IRCJO": {
@@ -1344,7 +1474,7 @@
 "vto": "2027-02-28",
 "symbol": "IRCJO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 21408926.0
 },
 "IRCNO": {
@@ -1355,7 +1485,7 @@
 "vto": "2027-10-23",
 "symbol": "IRCNO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 15799810.0
 },
 "IRCOO": {
@@ -1366,7 +1496,7 @@
 "vto": "2029-10-23",
 "symbol": "IRCOO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 51467822.0
 },
 "IRCPO": {
@@ -1377,7 +1507,7 @@
 "vto": "2035-03-31",
 "symbol": "IRCPO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 480454198.0
 },
 "IRCQO": {
@@ -1388,7 +1518,7 @@
 "vto": "2027-06-08",
 "symbol": "IRCQO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "JNC6O": {
 "vn": 30000000.0,
@@ -1398,7 +1528,7 @@
 "vto": "2027-10-03",
 "symbol": "JNC6O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 30000000.0
 },
 "JNC7O": {
@@ -1409,7 +1539,7 @@
 "vto": "2028-06-25",
 "symbol": "JNC7O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 30000000.0
 },
 "LDCGO": {
@@ -1420,7 +1550,7 @@
 "vto": "2027-10-04",
 "symbol": "LDCGO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 31092846.0
 },
 "LECGO": {
@@ -1431,7 +1561,7 @@
 "vto": "2027-08-30",
 "symbol": "LECGO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "LMS7O": {
 "vn": 137898136.0,
@@ -1441,7 +1571,7 @@
 "vto": "2028-10-12",
 "symbol": "LMS7O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 137898136.0
 },
 "LMS8O": {
@@ -1452,18 +1582,18 @@
 "vto": "2027-03-21",
 "symbol": "LMS8O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 100000000.0
 },
 "LOC5O": {
-"vn": 105958495.0,
-"residual": 105958495.0,
+"vn": 82978795.0,
+"residual": 82978795.0,
 "emisor": "LOMA NEGRA COMPAÑIA INDUSTRIAL ARGENTINA SOCIEDAD ANONIMA",
 "isin": "AR0579536985",
 "vto": "2027-07-24",
 "symbol": "LOC5O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 112872134.0
 },
 "LOC6O": {
@@ -1474,7 +1604,7 @@
 "vto": "2029-01-23",
 "symbol": "LOC6O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 60000000.0
 },
 "LOC7O": {
@@ -1497,7 +1627,7 @@
 "vto": "2034-07-28",
 "symbol": "LQC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 400000000.0
 },
 "LR7BO": {
@@ -1508,7 +1638,7 @@
 "vto": "2026-12-10",
 "symbol": "LR7BO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 2495750.0
 },
 "LR8BO": {
@@ -1519,7 +1649,7 @@
 "vto": "2028-07-31",
 "symbol": "LR8BO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "LUC5O": {
 "vn": 49624241.0,
@@ -1529,7 +1659,7 @@
 "vto": "2029-02-26",
 "symbol": "LUC5O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 49624241.0
 },
 "MCC1O": {
@@ -1540,7 +1670,7 @@
 "vto": "2029-03-10",
 "symbol": "MCC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 29887257.0
 },
 "MCC2O": {
@@ -1551,7 +1681,7 @@
 "vto": "2027-06-02",
 "symbol": "MCC2O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 30169157.0
 },
 "MCC3O": {
@@ -1562,7 +1692,7 @@
 "vto": "2030-05-11",
 "symbol": "MCC3O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 196759808.0
 },
 "MGCMO": {
@@ -1573,7 +1703,7 @@
 "vto": "2031-09-10",
 "symbol": "MGCMO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 410000000.0
 },
 "MGCNO": {
@@ -1584,7 +1714,7 @@
 "vto": "2028-10-04",
 "symbol": "MGCNO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 83977835.0
 },
 "MGCOO": {
@@ -1595,7 +1725,7 @@
 "vto": "2034-12-16",
 "symbol": "MGCOO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 360000000.0
 },
 "MGCQO": {
@@ -1606,7 +1736,7 @@
 "vto": "2028-08-06",
 "symbol": "MGCQO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 104633623.0
 },
 "MGCRO": {
@@ -1617,7 +1747,7 @@
 "vto": "2037-11-14",
 "symbol": "MGCRO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 450000000.0
 },
 "MGCTO": {
@@ -1628,7 +1758,7 @@
 "vto": "2029-04-01",
 "symbol": "MGCTO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 200000000.0
 },
 "MGCUO": {
@@ -1639,7 +1769,7 @@
 "vto": "2030-08-21",
 "symbol": "MGCUO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 138387000.0
 },
 "MGCVO": {
@@ -1662,7 +1792,7 @@
 "vto": "2027-07-29",
 "symbol": "MIC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 26497257.0
 },
 "MIC6O": {
@@ -1673,7 +1803,7 @@
 "vto": "2028-05-28",
 "symbol": "MIC6O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 22382970.0
 },
 "MJC1O": {
@@ -1684,7 +1814,8 @@
 "vto": "2027-02-19",
 "symbol": "MJC1D",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30",
+"mto_tablero": 3605071.0
 },
 "MR44O": {
 "vn": 79207745.0,
@@ -1694,7 +1825,7 @@
 "vto": "2036-06-30",
 "symbol": "MR44O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "MR45O": {
 "vn": 41884831.0,
@@ -1704,7 +1835,7 @@
 "vto": "2036-06-30",
 "symbol": "MR45O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "MR46O": {
 "vn": 400572624.0,
@@ -1714,7 +1845,7 @@
 "vto": "2034-12-31",
 "symbol": "MR46O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "MR47O": {
 "vn": 55151526.0,
@@ -1724,7 +1855,7 @@
 "vto": "2036-06-30",
 "symbol": "MR47O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "MR48O": {
 "vn": 2253323.0,
@@ -1734,7 +1865,7 @@
 "vto": "2034-12-31",
 "symbol": "MR48O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "MSSFO": {
 "vn": 33500000.0,
@@ -1744,7 +1875,7 @@
 "vto": "2027-07-23",
 "symbol": "MSSFO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 33500000.0
 },
 "MSSGO": {
@@ -1755,7 +1886,7 @@
 "vto": "2029-04-16",
 "symbol": "MSSGO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 34876339.0
 },
 "MTC2O": {
@@ -1766,7 +1897,7 @@
 "vto": "2028-06-22",
 "symbol": "MTC2O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 42000000.0
 },
 "MU32O": {
@@ -1777,7 +1908,7 @@
 "vto": "2027-12-19",
 "symbol": "MU32O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "MUC4O": {
 "vn": 10000000.0,
@@ -1787,14 +1918,14 @@
 "vto": "2027-10-27",
 "symbol": "MUC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "NDG34": {
 "vn": 500000000.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Provincia del Neuquén",
+"isin": "USP7169GAB51",
+"vto": "2034-08-25",
 "symbol": "NDG34",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -1804,9 +1935,9 @@
 "NDT25": {
 "vn": 377164454.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Provincia del Neuquén",
+"isin": "USP7169GAA78",
+"vto": "2030-04-27",
 "symbol": "NDT25",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -1821,7 +1952,7 @@
 "vto": "2029-08-25",
 "symbol": "NPCCO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 89067309.0
 },
 "NPCDO": {
@@ -1832,7 +1963,7 @@
 "vto": "2030-04-30",
 "symbol": "NPCDO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 130120007.0
 },
 "NPCEO": {
@@ -1843,7 +1974,7 @@
 "vto": "2029-07-27",
 "symbol": "NPCEO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 94283031.0
 },
 "NPCFO": {
@@ -1854,7 +1985,7 @@
 "vto": "2029-10-08",
 "symbol": "NPCFO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "OLC5O": {
 "vn": 85000000.0,
@@ -1864,7 +1995,7 @@
 "vto": "2028-06-12",
 "symbol": "OLC5O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 85000000.0
 },
 "OLC6O": {
@@ -1875,7 +2006,7 @@
 "vto": "2029-06-05",
 "symbol": "OLC6O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 115514950.0
 },
 "OLC7O": {
@@ -1886,7 +2017,7 @@
 "vto": "2030-02-23",
 "symbol": "OLC7O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 184477622.0
 },
 "OT41O": {
@@ -1897,7 +2028,7 @@
 "vto": "2028-01-17",
 "symbol": "OT41O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 28306584.0
 },
 "OT42O": {
@@ -1908,7 +2039,7 @@
 "vto": "2030-01-17",
 "symbol": "OT42O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 35231293.0
 },
 "OTS2O": {
@@ -1919,7 +2050,7 @@
 "vto": "2027-04-24",
 "symbol": "OTS2O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 32947113.0
 },
 "OTS3O": {
@@ -1930,7 +2061,7 @@
 "vto": "2028-11-01",
 "symbol": "OTS3O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 35529895.0
 },
 "OTS6O": {
@@ -1941,7 +2072,7 @@
 "vto": "2029-07-29",
 "symbol": "OTS6O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 50000000.0
 },
 "OTS7O": {
@@ -1952,7 +2083,7 @@
 "vto": "2030-09-25",
 "symbol": "OTS7O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "OZC3O": {
 "vn": 33578943.0,
@@ -1962,7 +2093,7 @@
 "vto": "2027-11-29",
 "symbol": "OZC3O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 16088343.0
 },
 "OZC8O": {
@@ -1973,7 +2104,7 @@
 "vto": "2033-06-11",
 "symbol": "OZC8O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 300000000.0
 },
 "PBS1M": {
@@ -1984,7 +2115,7 @@
 "vto": "2028-12-23",
 "symbol": "PBS1M",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "PBS2M": {
 "vn": 4500000.0,
@@ -1994,7 +2125,7 @@
 "vto": "2029-09-14",
 "symbol": "PB2MD",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "PECNO": {
 "vn": 63916173.0,
@@ -2004,7 +2135,7 @@
 "vto": "2032-08-25",
 "symbol": "PECNO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "PFC2O": {
 "vn": 54325110.0,
@@ -2014,7 +2145,7 @@
 "vto": "2027-07-14",
 "symbol": "PFC2O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 54325110.0
 },
 "PFC3O": {
@@ -2025,7 +2156,7 @@
 "vto": "2029-11-08",
 "symbol": "PFC3O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 70000000.0
 },
 "PFC4O": {
@@ -2036,7 +2167,7 @@
 "vto": "2030-08-28",
 "symbol": "PFC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "PHC4O": {
 "vn": 20394733.0,
@@ -2046,7 +2177,7 @@
 "vto": "2029-05-12",
 "symbol": "PHC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "PLC1O": {
 "vn": 74164370.0,
@@ -2056,7 +2187,7 @@
 "vto": "2028-01-27",
 "symbol": "PLC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 74164370.0
 },
 "PLC2O": {
@@ -2067,7 +2198,7 @@
 "vto": "2030-01-27",
 "symbol": "PLC2O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 123020337.0
 },
 "PLC3O": {
@@ -2078,7 +2209,7 @@
 "vto": "2028-04-30",
 "symbol": "PLC3O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 90722914.0
 },
 "PLC4O": {
@@ -2089,7 +2220,7 @@
 "vto": "2032-05-30",
 "symbol": "PLC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 650000000.0
 },
 "PLC5O": {
@@ -2100,7 +2231,7 @@
 "vto": "2031-05-18",
 "symbol": "PLC5O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 500000000.0
 },
 "PLC6O": {
@@ -2111,7 +2242,7 @@
 "vto": "2029-02-27",
 "symbol": "PLC6O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 167492889.0
 },
 "PLC7O": {
@@ -2122,15 +2253,15 @@
 "vto": "2037-09-30",
 "symbol": "PLC7O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 450000000.0
 },
 "PMM29": {
 "vn": 590000000.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Provincia de Mendoza",
+"isin": "USP6480JAH07",
+"vto": "2029-03-19",
 "symbol": "PMM29",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -2145,7 +2276,7 @@
 "vto": "2027-09-27",
 "symbol": "PN34O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 23055471.0
 },
 "PN35O": {
@@ -2156,7 +2287,7 @@
 "vto": "2029-09-27",
 "symbol": "PN35O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 176944529.0
 },
 "PN36O": {
@@ -2167,7 +2298,7 @@
 "vto": "2031-11-13",
 "symbol": "PN36O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 78100553.0
 },
 "PN37O": {
@@ -2178,7 +2309,7 @@
 "vto": "2028-11-13",
 "symbol": "PN37O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 74172648.0
 },
 "PN38O": {
@@ -2189,7 +2320,7 @@
 "vto": "2027-08-11",
 "symbol": "PN38O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 120000000.0
 },
 "PN41O": {
@@ -2200,7 +2331,7 @@
 "vto": "2029-08-27",
 "symbol": "PN41O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 85939129.0
 },
 "PN42O": {
@@ -2211,7 +2342,7 @@
 "vto": "2027-04-17",
 "symbol": "PN42O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 56135832.0
 },
 "PN43O": {
@@ -2222,7 +2353,7 @@
 "vto": "2037-01-15",
 "symbol": "PN43O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 375000000.0
 },
 "PNDCO": {
@@ -2233,7 +2364,7 @@
 "vto": "2027-04-30",
 "symbol": "PNDCO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 300000000.0
 },
 "PNXCO": {
@@ -2244,7 +2375,7 @@
 "vto": "2032-04-30",
 "symbol": "PNXCO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 400000000.0
 },
 "PQCRO": {
@@ -2255,7 +2386,7 @@
 "vto": "2028-10-22",
 "symbol": "PQCRO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 46018072.0
 },
 "PQCSO": {
@@ -2266,7 +2397,7 @@
 "vto": "2031-02-17",
 "symbol": "PQCSO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 65000000.0
 },
 "PQCTO": {
@@ -2277,7 +2408,7 @@
 "vto": "2028-07-21",
 "symbol": "PQCTO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 38916527.0
 },
 "PUC2O": {
@@ -2288,7 +2419,7 @@
 "vto": "2027-08-28",
 "symbol": "PUC2O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 9158045.0
 },
 "PZCGO": {
@@ -2299,7 +2430,7 @@
 "vto": "2028-06-04",
 "symbol": "PZCGO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 9587538.0
 },
 "RAC5O": {
@@ -2322,7 +2453,7 @@
 "vto": "2036-08-04",
 "symbol": "RAC8O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 67000000.0
 },
 "RC1CO": {
@@ -2333,7 +2464,7 @@
 "vto": "2033-07-31",
 "symbol": "RC1CO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 350000000.0
 },
 "RC5CO": {
@@ -2344,7 +2475,7 @@
 "vto": "2029-05-21",
 "symbol": "RC5CO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 50000000.0
 },
 "RC7CO": {
@@ -2355,7 +2486,7 @@
 "vto": "2029-10-05",
 "symbol": "RC7CO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "RCCRO": {
 "vn": 68415046.0,
@@ -2365,7 +2496,7 @@
 "vto": "2027-05-09",
 "symbol": "RCCRO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 68415046.0
 },
 "RUCDO": {
@@ -2376,7 +2507,7 @@
 "vto": "2030-12-05",
 "symbol": "RUCDO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 176647540.0
 },
 "RUCEO": {
@@ -2387,7 +2518,7 @@
 "vto": "2027-10-30",
 "symbol": "RUCEO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 59743617.0
 },
 "RZ9BO": {
@@ -2398,7 +2529,7 @@
 "vto": "2029-09-03",
 "symbol": "RZ9BO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 7015603.0
 },
 "RZABO": {
@@ -2409,7 +2540,7 @@
 "vto": "2029-09-03",
 "symbol": "RZABO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 23529711.0
 },
 "RZBBO": {
@@ -2420,7 +2551,7 @@
 "vto": "2029-09-03",
 "symbol": "RZBBO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "RZBCO": {
 "vn": 20214109.0,
@@ -2430,14 +2561,14 @@
 "vto": "2029-09-03",
 "symbol": "RZBCO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "SA24D": {
 "vn": 358000000.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Provincia de Salta",
+"isin": "USP8388TAB00",
+"vto": "2027-12-01",
 "symbol": "SA24D",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -2452,7 +2583,7 @@
 "vto": "2027-09-05",
 "symbol": "SBC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 11280773.0
 },
 "SBC2O": {
@@ -2463,18 +2594,18 @@
 "vto": "2029-01-16",
 "symbol": "SBC2O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 40979825.0
 },
 "SBC3O": {
 "vn": 26971883.0,
-"residual": 26971883.0,
+"residual": 24544413.53,
 "emisor": "Scania Credit Argentina S.A.U.",
 "isin": "AR0183143921",
 "vto": "2029-05-26",
 "symbol": "SBC3O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 26971883.0
 },
 "SBC4O": {
@@ -2485,14 +2616,14 @@
 "vto": "2029-09-08",
 "symbol": "SBC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "SFD34": {
 "vn": 800000000.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Provincia de Santa Fe",
+"isin": "USP84641AD49",
+"vto": "2034-12-11",
 "symbol": "SFD34",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -2507,7 +2638,7 @@
 "vto": "2026-12-09",
 "symbol": "SIC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "SIC2O": {
 "vn": 50000000.0,
@@ -2517,15 +2648,15 @@
 "vto": "2029-06-19",
 "symbol": "SIC2O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 50000000.0
 },
 "SJO35": {
 "vn": 600000000.0,
 "residual": null,
-"emisor": "",
-"isin": "",
-"vto": "",
+"emisor": "Provincia de San Juan",
+"isin": "USP84469AC23",
+"vto": "2035-10-01",
 "symbol": "SJO35",
 "fuente": "manual",
 "fecha": "2026-11-25",
@@ -2540,7 +2671,7 @@
 "vto": "2029-07-14",
 "symbol": "SNABO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 7297608.0
 },
 "SNEBO": {
@@ -2551,7 +2682,7 @@
 "vto": "2029-07-14",
 "symbol": "SNEBO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "SNSBO": {
 "vn": 5864584.0,
@@ -2561,7 +2692,7 @@
 "vto": "2029-07-14",
 "symbol": "SNSBO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 18037687.0
 },
 "SNSDO": {
@@ -2572,7 +2703,7 @@
 "vto": "2029-07-14",
 "symbol": "SNSDO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 16269057.0
 },
 "STCFO": {
@@ -2583,7 +2714,7 @@
 "vto": "2027-02-18",
 "symbol": "STCFO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 11783694.0
 },
 "T641O": {
@@ -2594,7 +2725,7 @@
 "vto": "2027-04-30",
 "symbol": "T641O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 32684639.0
 },
 "T672O": {
@@ -2605,7 +2736,7 @@
 "vto": "2027-02-22",
 "symbol": "T672O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "T673O": {
 "vn": 13849604.0,
@@ -2615,7 +2746,7 @@
 "vto": "2027-11-22",
 "symbol": "T673O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "T682O": {
 "vn": 68760964.0,
@@ -2637,7 +2768,7 @@
 "vto": "2028-01-03",
 "symbol": "TBCAO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "TLCMO": {
 "vn": 617217000.0,
@@ -2647,7 +2778,7 @@
 "vto": "",
 "symbol": "TLCMO",
 "fuente": "tablero",
-"fecha": "2026-11-12",
+"fecha": "2026-11-30",
 "mto_tablero": 617217000.0
 },
 "TLCOO": {
@@ -2658,7 +2789,7 @@
 "vto": "2028-11-28",
 "symbol": "TLCOO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 75247975.0
 },
 "TLCPO": {
@@ -2669,7 +2800,7 @@
 "vto": "2033-05-28",
 "symbol": "TLCPO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 1000000000.0
 },
 "TLCQO": {
@@ -2680,7 +2811,7 @@
 "vto": "2027-07-02",
 "symbol": "TLCQO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 50489739.0
 },
 "TLCTO": {
@@ -2691,7 +2822,7 @@
 "vto": "2036-01-20",
 "symbol": "TLCTO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 600000000.0
 },
 "TLCUO": {
@@ -2702,7 +2833,7 @@
 "vto": "2029-03-05",
 "symbol": "TLCUO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 81329886.0
 },
 "TLCVO": {
@@ -2713,7 +2844,7 @@
 "vto": "2030-05-29",
 "symbol": "TLCVO",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "TLCWO": {
 "vn": 35149670.0,
@@ -2723,7 +2854,7 @@
 "vto": "2030-05-29",
 "symbol": "TLCWO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 35149670.0
 },
 "TSC3O": {
@@ -2734,7 +2865,7 @@
 "vto": "",
 "symbol": "TSC3O",
 "fuente": "tablero",
-"fecha": "2026-11-12",
+"fecha": "2026-11-30",
 "mto_tablero": 490000000.0
 },
 "TSC4O": {
@@ -2745,7 +2876,7 @@
 "vto": "2035-11-20",
 "symbol": "TSC4O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 500000000.0
 },
 "TT1AO": {
@@ -2762,7 +2893,7 @@
 "vto": "2027-10-24",
 "symbol": "TTC8O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 67430342.0
 },
 "TTC9O": {
@@ -2773,7 +2904,7 @@
 "vto": "2029-10-24",
 "symbol": "TTC9O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 80541942.0
 },
 "TTCAO": {
@@ -2784,7 +2915,7 @@
 "vto": "2033-01-22",
 "symbol": "TTCAO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 400000000.0
 },
 "TTCBO": {
@@ -2795,7 +2926,7 @@
 "vto": "2027-10-16",
 "symbol": "TTCBO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 114452024.0
 },
 "TTCDO": {
@@ -2806,7 +2937,7 @@
 "vto": "2030-11-03",
 "symbol": "TTCDO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 750000000.0
 },
 "TTCEO": {
@@ -2817,7 +2948,7 @@
 "vto": "2029-05-21",
 "symbol": "TTCEO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 100000000.0
 },
 "VBC1O": {
@@ -2828,18 +2959,18 @@
 "vto": "2027-03-11",
 "symbol": "VBC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 30000000.0
 },
 "VMC1O": {
-"vn": 233654373.0,
-"residual": 233654373.0,
+"vn": 300000000.0,
+"residual": 300000000.0,
 "emisor": "VMOS SOCIEDAD ANONIMA",
 "isin": "AR0735310937",
 "vto": "2030-09-22",
 "symbol": "VMC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 233654373.0
 },
 "VSCOO": {
@@ -2862,7 +2993,7 @@
 "vto": "2029-05-03",
 "symbol": "VSCPO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 46561789.0
 },
 "VSCRO": {
@@ -2873,7 +3004,7 @@
 "vto": "2031-10-10",
 "symbol": "VSCRO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 150000000.0
 },
 "VSCTO": {
@@ -2884,7 +3015,7 @@
 "vto": "2035-12-10",
 "symbol": "VSCTO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 600000000.0
 },
 "VSCUO": {
@@ -2895,7 +3026,7 @@
 "vto": "2030-03-07",
 "symbol": "VSCUO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 92413570.0
 },
 "VSCVO": {
@@ -2906,7 +3037,7 @@
 "vto": "2033-06-10",
 "symbol": "VSCVO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 500000000.0
 },
 "VSCXO": {
@@ -2930,7 +3061,7 @@
 "vto": "2028-01-16",
 "symbol": "VSCYO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 75000000.0
 },
 "VSCZO": {
@@ -2941,7 +3072,7 @@
 "vto": "2029-07-16",
 "symbol": "VSCZO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 75000000.0
 },
 "WBS3O": {
@@ -2952,7 +3083,7 @@
 "vto": "2027-07-06",
 "symbol": "WBS3O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 46491206.0
 },
 "XMC1O": {
@@ -2963,7 +3094,7 @@
 "vto": "2027-11-11",
 "symbol": "XMC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 50000000.0
 },
 "YCAMO": {
@@ -2974,7 +3105,7 @@
 "vto": "2027-07-21",
 "symbol": "YCAMO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 809303000.0
 },
 "YFCGO": {
@@ -2985,7 +3116,7 @@
 "vto": "2027-02-27",
 "symbol": "YFCGO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 11287656.0
 },
 "YFCIO": {
@@ -2996,7 +3127,7 @@
 "vto": "2027-06-13",
 "symbol": "YFCIO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 10199945.0
 },
 "YFCJO": {
@@ -3007,19 +3138,8 @@
 "vto": "2032-10-16",
 "symbol": "YFCJO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 420000000.0
-},
-"YFCKO": {
-"vn": 49018232.0,
-"residual": 49018232.0,
-"emisor": "YPF Energía Eléctrica S.A.",
-"isin": "AR0015491712",
-"vto": "2026-11-22",
-"symbol": "YFCKO",
-"fuente": "ficha",
-"fecha": "2026-11-10",
-"mto_tablero": 49018232.0
 },
 "YFCLO": {
 "vn": 50981768.0,
@@ -3029,7 +3149,7 @@
 "vto": "2028-11-22",
 "symbol": "YFCLO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 50981768.0
 },
 "YFCMO": {
@@ -3040,7 +3160,7 @@
 "vto": "2027-05-20",
 "symbol": "YFCMO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 53827026.0
 },
 "YFCOO": {
@@ -3051,7 +3171,7 @@
 "vto": "2028-12-15",
 "symbol": "YFCOO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 45021217.0
 },
 "YFCPO": {
@@ -3062,7 +3182,7 @@
 "vto": "2029-08-18",
 "symbol": "YFCPO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 50000000.0
 },
 "YM34O": {
@@ -3073,7 +3193,7 @@
 "vto": "2034-01-17",
 "symbol": "YM34O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 1100000000.0
 },
 "YM35O": {
@@ -3107,7 +3227,7 @@
 "vto": "2027-07-22",
 "symbol": "YM38O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 250000000.0
 },
 "YM39O": {
@@ -3118,7 +3238,7 @@
 "vto": "2030-07-22",
 "symbol": "YM39O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 57565044.0
 },
 "YM40O": {
@@ -3129,7 +3249,7 @@
 "vto": "2028-08-28",
 "symbol": "YM40O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 51383412.0
 },
 "YM41O": {
@@ -3140,7 +3260,7 @@
 "vto": "2027-01-08",
 "symbol": "YM41O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 99005943.0
 },
 "YM42O": {
@@ -3151,7 +3271,7 @@
 "vto": "2029-03-02",
 "symbol": "YM42O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 355922807.0
 },
 "YM43O": {
@@ -3162,7 +3282,7 @@
 "vto": "2030-04-14",
 "symbol": "YM43O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 122146525.0
 },
 "YM44O": {
@@ -3173,7 +3293,7 @@
 "vto": "2035-06-18",
 "symbol": "YM44O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 1200000000.0
 },
 "YMC1O": {
@@ -3184,7 +3304,7 @@
 "vto": "2029-06-27",
 "symbol": "YMC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 398972000.0
 },
 "YMCIO": {
@@ -3195,7 +3315,7 @@
 "vto": "2029-06-30",
 "symbol": "YMCIO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 747833257.0
 },
 "YMCJO": {
@@ -3206,7 +3326,7 @@
 "vto": "2033-09-30",
 "symbol": "YMCJO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 575649021.0
 },
 "YMCXO": {
@@ -3217,7 +3337,7 @@
 "vto": "2031-09-11",
 "symbol": "YMCXO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 500000000.0
 },
 "YMCYO": {
@@ -3228,7 +3348,7 @@
 "vto": "2028-10-10",
 "symbol": "YMCYO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 125000000.0
 },
 "YMCZO": {
@@ -3239,7 +3359,7 @@
 "vto": "2028-10-10",
 "symbol": "YMCZO",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 25000000.0
 },
 "ZPC2O": {
@@ -3250,7 +3370,7 @@
 "vto": "2027-06-02",
 "symbol": "ZPC2O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 7000000.0
 },
 "ZPC3O": {
@@ -3261,7 +3381,7 @@
 "vto": "2027-09-03",
 "symbol": "ZPC3O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "ZPC5O": {
 "vn": 20000000.0,
@@ -3271,7 +3391,7 @@
 "vto": "2029-06-26",
 "symbol": "ZPC5O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "ZPC6O": {
 "vn": 15000000.0,
@@ -3281,7 +3401,7 @@
 "vto": "2030-10-19",
 "symbol": "ZPC6O",
 "fuente": "ficha",
-"fecha": "2026-11-10"
+"fecha": "2026-11-30"
 },
 "ZZC1O": {
 "vn": 70000000.0,
@@ -3291,7 +3411,7 @@
 "vto": "2027-02-21",
 "symbol": "ZZC1O",
 "fuente": "ficha",
-"fecha": "2026-11-10",
+"fecha": "2026-11-30",
 "mto_tablero": 70000000.0
 }
 }
