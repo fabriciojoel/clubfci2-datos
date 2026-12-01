@@ -1,0 +1,27 @@
+{
+ "version": "202611302146",
+ "api": 1,
+ "archivos": {
+  "bot_api.mjs": "f4f6bef06be7a854ec304ca6f6042ca4e5d5130680cd3ee3f3e0dfaf611b851f",
+  "bot_version.mjs": "5f77b41041469f67cfb52ff045a6b0c2764e16283c66a1fe131538693edf179b",
+  "bot_webhook.mjs": "bf4d4ac70490ef7dfa75078d6f4519c4086ba306e9189787738d96fdbcca90bc",
+  "telegram_srv.mjs": "d77a931f8423c09f91aa74f9490e281200497cf5153f15cb9c98e86ae8f698da",
+  "visitas_srv.mjs": "f19581d0ad55ec01684964f5ba0c14369f02bfa327a417618fbfefedfe1d1be1",
+  "bot_srv.mjs": "eca2dec9ce39f76d7020764923eedb0110d4a218e0d44b7380694d2d3da35693",
+  "js/data.js": "2869180acb5cd39b68147555c7d8e67ae811936a6f0d431fbf83d98922eda7e6",
+  "js/fuente.js": "fb629c50bf2144ade474bba9e4562eadde596d1e723f06f44846b0d6f09440bf",
+  "js/config.js": "17763c8c6bfbce245404a5e228f3eb33b0c1bded28f271801b65baa688fd2242",
+  "js/flujo.js": "21692638b330785b09fd176e5d971571ca89431cddfcbce4412b38074b8721ad",
+  "js/finance.js": "557490fd597c6e9bbf6ab4efa9a56963ab46a5a2bb26e15edcd36456d4325150",
+  "js/market.js": "151dc21f094521e7a2a401cc9105b02016fc46cbf7496e2e921bd85142be7501",
+  "js/emisores.js": "ec4c0141beb0ff1567b215728af3211d9a6185a9197babd2a675c44aad8dcfcb",
+  "js/niveles.js": "e695af96d04c4b05482a3bb19a57b27295e6fc8356425cbc971554c7f9daecf4",
+  "js/metodologia.js": "65b6e057bc12622b0611e8135b23810d0710ce9a502f885d57793a8623c8f1d8",
+  "js/sectores.js": "ca751589dfed4e3298567becf0ffea90158b9c0ed861575c49851930b246bc93",
+  "js/liquidez_datos.js": "0df5442a0ee35a602076e4a95818e155c24247ba9959341184b9afc1d9a4a17d",
+  "bot_admin_srv.mjs": "ba406c65d47b03e2152e24a82217dae312c6a0cb9b8fae3d27df0c4edee5dd04",
+  "seguimiento_srv.mjs": "064d599aaf0b39ba95de806c9bc6445bfd36d34dd31b81a13e2a5696d0a73ec2"
+ },
+ "generado": "2026-12-01T00:46:10.959Z",
+ "firma": "6aa0fa83ffeb6ecc5afd62d6d42ab967ab6e9b3ae2f8de6d0f7e25b579ae7d82"
+}
