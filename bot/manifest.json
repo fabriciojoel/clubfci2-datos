@@ -1,13 +1,13 @@
 {
- "version": "202611302149",
+ "version": "202611302249",
  "api": 1,
  "archivos": {
   "bot_api.mjs": "f4f6bef06be7a854ec304ca6f6042ca4e5d5130680cd3ee3f3e0dfaf611b851f",
-  "bot_version.mjs": "1d2bd9b87bb5723a61ed2f9c0315e262227b0f0b94d44f7db960db08550f24f2",
+  "bot_version.mjs": "c4e320670003dce5e079ee3b495274efe8ee9aae511a1b57a36c4e210b8369ad",
   "bot_webhook.mjs": "bf4d4ac70490ef7dfa75078d6f4519c4086ba306e9189787738d96fdbcca90bc",
   "telegram_srv.mjs": "d77a931f8423c09f91aa74f9490e281200497cf5153f15cb9c98e86ae8f698da",
   "visitas_srv.mjs": "f19581d0ad55ec01684964f5ba0c14369f02bfa327a417618fbfefedfe1d1be1",
-  "bot_srv.mjs": "3da696cfb95b6cd84ab602aaaf0f72e6c651eed0bcd8d70190702f498379622d",
+  "bot_srv.mjs": "71f373f0b4032b8f03e91a06ba213405926fafa16a28fb20147a8a7a6b3d1d35",
   "js/data.mjs": "c019c5ec5a60d6b5522a5952dc4ee3b980d717edb88341119d66f3c93c3c150e",
   "js/fuente.mjs": "fb629c50bf2144ade474bba9e4562eadde596d1e723f06f44846b0d6f09440bf",
   "js/config.mjs": "efd6f36f1bc4cb3b61abac5b26c8a4ef89cf62ff426ef421c3cfdd605e01be66",
@@ -22,6 +22,6 @@
   "bot_admin_srv.mjs": "ba406c65d47b03e2152e24a82217dae312c6a0cb9b8fae3d27df0c4edee5dd04",
   "seguimiento_srv.mjs": "064d599aaf0b39ba95de806c9bc6445bfd36d34dd31b81a13e2a5696d0a73ec2"
  },
- "generado": "2026-12-01T00:49:46.831Z",
- "firma": "5be70a72d455c6c11048cfa8e85cc69d005ff6ab96d0ac060e02cff4bfe987d8"
+ "generado": "2026-12-01T01:49:22.480Z",
+ "firma": "34d578e0c24eb8f094fcafbc080e5a0377d0d37bd852a62da45b04b5e51bf0a1"
 }
