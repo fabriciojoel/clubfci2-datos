@@ -28,8 +28,8 @@
 // banda de luminosidad a propósito (tokens de marca, ver claude.md). Además la
 // identidad nunca depende del color: punto vs línea, y leyenda con texto.
 
-import { loadEmisores, emisorDeInstrumento } from "./emisores.js";
-import { pieMetodo, F } from "./metodologia.js";
+import { loadEmisores, emisorDeInstrumento } from "./emisores.mjs";
+import { pieMetodo, F } from "./metodologia.mjs";
 
 const nf = (d) => new Intl.NumberFormat("es-AR", { minimumFractionDigits: d, maximumFractionDigits: d });
 const fmt = (v, d = 2) => (v == null || !isFinite(v) ? "—" : nf(d).format(v));
@@ -41,7 +41,7 @@ const pb = (v) => `${v >= 0 ? "+" : "−"}${fmt(Math.abs(v), 0)} pb`;
 // vencimiento la TIR anualizada no significa nada (la planilla da cosas como
 // 600% o -60%), y fuera de -5%..50% es casi siempre un precio viejo o un bono
 // en problemas cuyo precio ya no depende de la duration.
-import { CFG } from "./config.js";
+import { CFG } from "./config.mjs";
 export const FILTRO = CFG.sectores.filtro;   // valores en js/config.js; los pisa data/calculo.json
 
 export function esValido(x) {

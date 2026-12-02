@@ -4,10 +4,10 @@
 // sus términos (fechas, tasas por período y amortizaciones) y el flujo se construye acá con
 // planilla/flujo.js. Las vencidas ya vienen filtradas por build.mjs (y se vuelven a filtrar
 // acá por si el JSON quedó de otro día).
-import { cargarDato } from "./fuente.js";
-import { CFG, cargarConfig } from "./config.js";
-import { cashflowApp } from "./flujo.js";
-import { yieldFromPrice, modifiedDuration, accruedInterest } from "./finance.js";
+import { cargarDato } from "./fuente.mjs";
+import { CFG, cargarConfig } from "./config.mjs";
+import { cashflowApp } from "./flujo.mjs";
+import { yieldFromPrice, modifiedDuration, accruedInterest } from "./finance.mjs";
 
 let _cache = null;
 let _loading = null;   // dedup: el router puede pedir los datos dos veces antes de resolver

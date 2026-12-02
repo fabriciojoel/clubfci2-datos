@@ -1,7 +1,7 @@
 // Integración con data912.com (API pública del mercado argentino, CORS habilitado).
 // Provee cotización en vivo de ONs/bonos y serie histórica (donde existe).
 
-import { CFG } from "./config.js";
+import { CFG } from "./config.mjs";
 
 const API = "https://data912.com";
 const SNAP_KEY = "px-snapshots-v1";

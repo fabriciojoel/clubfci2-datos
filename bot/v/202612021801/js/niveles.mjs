@@ -1,7 +1,7 @@
 // Escala de 7 colores (nv1 = mejor … nv7 = peor) para notas y puntajes:
 // 2 verdes (oscuro mejor), 3 amarillos (más naranja peor), 2 rojos (más oscuro peor).
 // Las notas usan las 7 familias de la escala de FIX (AAA, AA, A, BBB, BB, B, CCC o menor).
-import { CFG } from "./config.js";
+import { CFG } from "./config.mjs";
 const FAM = ["AAA", "AA", "A", "BBB", "BB", "B"];
 
 export function nvNota(nota) {

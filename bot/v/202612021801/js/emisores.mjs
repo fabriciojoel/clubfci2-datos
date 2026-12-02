@@ -9,11 +9,11 @@
 // (círculo / rombo / triángulo) y un texto, y los números van en tinta de
 // texto, no del color del estado.
 
-import { cargarDato } from "./fuente.js";
-import { nvNota, nvPuntaje } from "./niveles.js";
-import { pieMetodo, F } from "./metodologia.js";
-import { bloqueEmisorHTML } from "./sectores.js";
-import { getNews } from "./market.js";
+import { cargarDato } from "./fuente.mjs";
+import { nvNota, nvPuntaje } from "./niveles.mjs";
+import { pieMetodo, F } from "./metodologia.mjs";
+import { bloqueEmisorHTML } from "./sectores.mjs";
+import { getNews } from "./market.mjs";
 
 const nf = (d) => new Intl.NumberFormat("es-AR", { minimumFractionDigits: d, maximumFractionDigits: d });
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

@@ -6,7 +6,7 @@
 //
 // Los módulos importan CFG y leen los valores AL USAR (no al cargar el módulo), porque la config llega
 // después de que los módulos se evalúan. Los objetos (CFG.sectores.filtro...) se mutan en el lugar.
-import { cargarDato } from "./fuente.js";
+import { cargarDato } from "./fuente.mjs";
 
 export const CFG = {
   sectores: {

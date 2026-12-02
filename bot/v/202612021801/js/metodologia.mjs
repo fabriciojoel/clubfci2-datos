@@ -7,8 +7,8 @@
 // Mantener sincronizado con el código: las fórmulas son las de js/finance.js, js/flujo.js,
 // js/market.js, js/sectores.js y tools/fix_emisores.py (umbrales del puntaje de emisores).
 
-import { ATIPICOS, FILTRO } from "./sectores.js";
-import { CFG } from "./config.js";
+import { ATIPICOS, FILTRO } from "./sectores.mjs";
+import { CFG } from "./config.mjs";
 
 // El Ratio de paridades y Rotación son solo del acceso premium: sin la clave no se nombran acá.
 const PREM = (() => { try { return !!localStorage.getItem("clubfci.sesion"); } catch { return false; } })();

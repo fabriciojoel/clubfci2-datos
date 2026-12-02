@@ -6,9 +6,9 @@
 // BYMA). Así, una ON que se carga con tools/on.mjs entra sola en el calendario y en la cobertura.
 // Lo que viene de balances y calificadoras está en data/liquidez.json (tools/liquidez_emisores.py).
 
-import { cargarDato } from "./fuente.js";
-import { cargarConfig } from "./config.js";
-import { construirFlujo, isoDe } from "./flujo.js";
+import { cargarDato } from "./fuente.mjs";
+import { cargarConfig } from "./config.mjs";
+import { construirFlujo, isoDe } from "./flujo.mjs";
 
 const nf = (d) => new Intl.NumberFormat("es-AR", { minimumFractionDigits: d, maximumFractionDigits: d });
 export const fmt = (v, d = 1) => (v == null || !isFinite(v) ? "—" : nf(d).format(v));
