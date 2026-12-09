@@ -3704,6 +3704,69 @@
    "nota": "Sin calificación local (FIX / Moody's): sin EBITDA"
   },
   {
+   "id": "transener",
+   "nombre": "Transener",
+   "sector": "Energía eléctrica",
+   "prefijos": [
+    "ETC"
+   ],
+   "cuit": "30663148776",
+   "balance": {
+    "cierre": "2026-09-30",
+    "tipo": "CONSOLIDADO",
+    "unidad": "Miles de $",
+    "presentacion": 3587750,
+    "a3500": 1517.0,
+    "xlsx": "https://www.cnv.gov.ar/SitioWeb/Reportes/EstadosContables?presentacionId=3587750&cucnv=1018",
+    "aif": "https://aif2.cnv.gov.ar/presentations/publicview/2dff2afa-6381-454e-ae5b-bf4a7895d9cc",
+    "ficha": "https://www.cnv.gov.ar/SitioWeb/Empresas/Empresa/30663148776"
+   },
+   "liquidez_usd": 27089080,
+   "fuente_liquidez": "balance",
+   "saldos": {
+    "fuente": "balance",
+    "fecha": "2026-09-30",
+    "liquidez_usd": 27089080,
+    "deuda_usd": 58649223,
+    "deuda_cp_usd": 36038087,
+    "patrimonio_usd": 686839833,
+    "intangibles_usd": 0
+   },
+   "calificadora": {
+    "fuente": "FIX SCR",
+    "url": "https://s3.us-east-2.amazonaws.com/cdn.fixscr.com/prod/data/Vvao_j6hXOX95yx3xoiZyVXM9NPgqUR-.pdf",
+    "fecha_informe": "2026-11-30",
+    "periodo": "Año Móvil 12 meses (sept-26)",
+    "fin": "2026-09-30",
+    "moneda": "ARS",
+    "unidad_txt": "millones de pesos",
+    "pagina": 10,
+    "moneda_funcional": "ARS",
+    "frase_moneda": "",
+    "cambio_2026": false,
+    "descartes": [],
+    "a3500_cierre": 1517.0,
+    "conversion": "todo al A3500 de cierre (moneda funcional peso, año móvil en moneda de cierre)"
+   },
+   "ebitda_usd": 347524061,
+   "fgo_usd": 269874753,
+   "fco_usd": 244437047,
+   "capex_usd": -104595254,
+   "dividendos_usd": -170472643,
+   "ffl_usd": -30630850,
+   "ventas_usd": 546933421,
+   "caja_usd": 25477258,
+   "deuda_cp_usd": 0,
+   "deuda_total_usd": 0,
+   "patrimonio_usd": 686839815,
+   "ratios": {
+    "deuda_neta_ebitda": -0.1,
+    "deuda_ebitda": 0.0,
+    "ebitda_int": null
+   },
+   "nota": "La calificadora informa deuda financiera cero: los pasivos financieros del balance de la CNV (US$ 59 M, los que usa deuda/patrimonio) son obligaciones que no cuenta como deuda"
+  },
+  {
    "id": "vista",
    "nombre": "Vista Energy",
    "sector": "Petróleo y gas",

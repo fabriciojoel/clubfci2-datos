@@ -1,5 +1,5 @@
 {
- "generado": "2026-10-08",
+ "generado": "2026-12-01",
  "emisores": {
   "aa2000": {
    "logo": "data/marcas/aa2000-logo.svg",
@@ -987,6 +987,22 @@
     "licencia": "Public domain",
     "licencia_url": "",
     "fuente": "https://commons.wikimedia.org/wiki/File:Torre_Telecom.JPG"
+   }
+  },
+  "transener": {
+   "logo": "data/marcas/transener-logo.png",
+   "logo_fuente": "https://commons.wikimedia.org/wiki/File:Transener_logo.png",
+   "foto": {
+    "src": "data/marcas/transener-foto.jpg",
+    "archivo": "Planta Transener Montecristo.JPG",
+    "w": 1400,
+    "h": 583,
+    "desc": "Estación transformadora de Transener en Montecristo, Córdoba",
+    "autor": "DinoCba",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Planta_Transener_Montecristo.JPG",
+    "pos": "50% 35%"
    }
   },
   "tgs": {

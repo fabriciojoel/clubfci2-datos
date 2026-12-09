@@ -13,6 +13,7 @@
     "madanes":    { "nombre": "Javier Madanes Quintanilla y familia", "perfil": "madanes2.html", "entramado": "madanes.html" },
     "pagani":     { "nombre": "Luis Pagani y familia", "perfil": "pagani2.html", "entramado": "pagani.html" },
     "rey":        { "nombre": "Edith Rodríguez de Rey y familia", "perfil": "rey2.html", "entramado": "rey.html" },
+    "chernajovsky": { "nombre": "Rubén Cherñajovsky y familia", "perfil": "cher2.html", "entramado": "cher.html" },
     "rocca":      { "nombre": "Paolo Rocca y familia", "perfil": "rocca2.html", "entramado": "rocca.html" }
   },
   "emisores": {
@@ -32,6 +33,8 @@
     "arcor":         [{ "familia": "pagani",     "nota": "Arcor es la cabeza del grupo de la familia Pagani." }],
     "mastellone":    [{ "familia": "pagani",     "nota": "Arcor tiene el 47,38% de Mastellone Hermanos (23,69% directo y 23,69% vía Bagley Latinoamérica)." }],
     "pluspetrol":    [{ "familia": "rey",        "nota": "Pluspetrol es la empresa del grupo de la familia Rey." }],
-    "tecpetrol":     [{ "familia": "rocca",      "nota": "Tecpetrol es la petrolera del Grupo Techint (San Faustin, familia Rocca)." }]
+    "tecpetrol":     [{ "familia": "rocca",      "nota": "Tecpetrol es la petrolera del Grupo Techint (San Faustin, familia Rocca)." }],
+    "transener":     [{ "familia": "brito",      "nota": "Genneia (grupo Brito) tiene, a través de Transmisión Eléctrica S.A., la cuarta parte de Citelec, la controlante de Transener (desde 2026)." },
+                      { "familia": "chernajovsky", "nota": "El grupo Edison, del que participan Rubén Cherñajovsky y Luis Galli (Newsan), tiene la otra cuarta parte de Citelec junto con Genneia (desde 2026)." }]
   }
 }
