@@ -57,7 +57,58 @@ export function positionPnL(inst, lots, currentDirty, cashflow) {
   }
   const total = pnlPrice != null ? pnlPrice + income : null;
   const totalPct = (total != null && cost) ? (total / cost) * 100 : null;
-  return { totalNom, cost, costNom, avgPrice, marketValue, pnlPrice, pnlPricePct, income, total, totalPct };
+  const incomePct = (cashflow && cost) ? (income / cost) * 100 : null;
+
+  // TIR de la tenencia (XIRR act/365) saliendo HOY al precio actual: cada compra con fecha y precio
+  // es un flujo negativo en su fecha; cada cupón/amortización cobrado después de esa compra, positivo
+  // en su fecha de pago; y el valor de mercado de esos nominales, positivo hoy. `flujosTir` se
+  // devuelve para la TIR del total de la cartera (se juntan los de todas las tenencias).
+  let tir = null, diasTenencia = null;
+  const flujosTir = [];
+  if (currentDirty != null) {
+    const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+    let tMin = null, nomTir = 0;
+    for (const l of lots || []) {
+      const nom = Number(l.nominales) || 0;
+      if (l.fecha == null || l.precio == null || !nom) continue;
+      const lotT = new Date(l.fecha + "T00:00:00").getTime();
+      if (!isFinite(lotT)) continue;
+      flujosTir.push({ t: lotT, v: -(l.precio / 100) * nom });
+      tMin = tMin == null ? lotT : Math.min(tMin, lotT);
+      nomTir += nom;
+      for (const f of (cashflow && cashflow.flows) || []) {
+        if (f.fecha && f.dias != null && f.dias <= 0 && f.fecha.getTime() > lotT) {
+          const v = ((f.interes || 0) + (f.amort || 0)) * nom / 100;
+          if (v) flujosTir.push({ t: f.fecha.getTime(), v });
+        }
+      }
+    }
+    if (nomTir) {
+      flujosTir.push({ t: hoy.getTime(), v: (currentDirty / 100) * nomTir });
+      diasTenencia = Math.round((hoy.getTime() - tMin) / 86400000);
+      tir = xirr(flujosTir);
+    }
+  }
+  return { totalNom, cost, costNom, avgPrice, marketValue, pnlPrice, pnlPricePct, income, incomePct, total, totalPct, tir, diasTenencia, flujosTir };
+}
+
+// TIR (XIRR) de flujos fechados [{t: ms, v}], en % efectivo anual con días corridos / 365.
+// Bisección entre −99% y +10.000%: con compras (−) antes que cobros (+) el valor presente baja
+// al subir la tasa y hay una sola raíz. null si no hay flujos de los dos signos o no cambia de signo.
+export function xirr(flujos) {
+  const fs = (flujos || []).filter((f) => f && isFinite(f.t) && isFinite(f.v) && f.v !== 0);
+  if (fs.length < 2 || !fs.some((f) => f.v > 0) || !fs.some((f) => f.v < 0)) return null;
+  const t0 = Math.min(...fs.map((f) => f.t));
+  const ys = fs.map((f) => ({ y: (f.t - t0) / (365 * 86400000), v: f.v }));
+  const vpn = (r) => ys.reduce((s, f) => s + f.v / Math.pow(1 + r, f.y), 0);
+  let lo = -0.99, hi = 100, flo = vpn(lo);
+  if (flo * vpn(hi) > 0) return null;
+  for (let i = 0; i < 200 && hi - lo > 1e-10; i++) {
+    const mid = (lo + hi) / 2, fm = vpn(mid);
+    if (fm === 0) return mid * 100;
+    if (flo * fm < 0) hi = mid; else { lo = mid; flo = fm; }
+  }
+  return ((lo + hi) / 2) * 100;
 }
 
 // Métricas agregadas de la cartera.

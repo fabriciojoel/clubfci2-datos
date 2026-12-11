@@ -230,8 +230,18 @@ export async function textoEmisor(texto) {
 const pad = (n) => String(n).padStart(2, "0");
 const isoLocal = (dt) => `${dt.getFullYear()}-${pad(dt.getMonth() + 1)}-${pad(dt.getDate())}`;
 const DIAS_SEM = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
-// Como el Calendario de la página: la fecha nominal que cae sábado o domingo se cobra el lunes.
-function aHabil(dt) { const d = new Date(dt.getFullYear(), dt.getMonth(), dt.getDate()); const w = d.getDay(); if (w === 6) d.setDate(d.getDate() + 2); else if (w === 0) d.setDate(d.getDate() + 1); return d; }
+// La fecha nominal que cae sábado, domingo o feriado (argentinadatos) se cobra el día hábil siguiente.
+// Sin respuesta de feriados, solo se corren los fines de semana (como el Calendario de la página).
+function aHabil(dt, feriados = new Set()) {
+  const d = new Date(dt.getFullYear(), dt.getMonth(), dt.getDate());
+  while (d.getDay() === 0 || d.getDay() === 6 || feriados.has(isoLocal(d))) d.setDate(d.getDate() + 1);
+  return d;
+}
+async function feriadosAR(anios) {
+  const out = new Set();
+  for (const a of anios) { const f = await jsonExt(`https://api.argentinadatos.com/v1/feriados/${a}`); if (Array.isArray(f)) for (const x of f) if (x && x.fecha) out.add(x.fecha); }
+  return out;
+}
 const base100 = (v) => v.toFixed(4).replace(/\.?0+$/, "").replace(".", ",");
 
 // Resumido (pedido de Fabricio 20/11): próximos 7 días, por día "TICKER total (C+I | I)".
@@ -240,6 +250,7 @@ export async function textoPagos(dias = 7) {
   const { items } = await universo();
   const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
   const hasta = new Date(hoy); hasta.setDate(hasta.getDate() + dias);
+  const feriados = await feriadosAR([...new Set([hoy.getFullYear(), hasta.getFullYear()])]);
   const porDia = new Map();
   for (const it of items) {
     let fl;
@@ -247,11 +258,13 @@ export async function textoPagos(dias = 7) {
     for (const f of fl) {
       if (!f.fecha || (!(f.amort > 0) && !(f.interes > 0))) continue;
       const nominal = new Date(f.fecha.getUTCFullYear(), f.fecha.getUTCMonth(), f.fecha.getUTCDate());
-      const d = aHabil(nominal);
-      if (d < hoy || d > hasta) continue;
+      const d = aHabil(nominal, feriados);
+      // Entra si se cobra dentro de la ventana o si su fecha nominal cae dentro (ej. vence el sábado del
+      // final de la ventana y se cobra el lunes siguiente: antes quedaba afuera, YM40D 28/11/2026).
+      if ((d < hoy || d > hasta) && (nominal < hoy || nominal > hasta)) continue;
       const k = isoLocal(d);
       if (!porDia.has(k)) porDia.set(k, []);
-      porDia.get(k).push({ it, cap: f.amort > 0 ? f.amort : 0, int: f.interes > 0 ? f.interes : 0 });
+      porDia.get(k).push({ it, cap: f.amort > 0 ? f.amort : 0, int: f.interes > 0 ? f.interes : 0, nominal: isoLocal(nominal) !== k ? nominal : null });
     }
   }
   const dias_ = [...porDia.keys()].sort();
@@ -262,7 +275,7 @@ export async function textoPagos(dias = 7) {
     const [y, m, d] = k.split("-").map(Number);
     lineas.push("", `<b>${DIAS_SEM[new Date(y, m - 1, d).getDay()]} ${pad(d)}/${pad(m)}</b>`);
     const evs = porDia.get(k).sort((a, b) => (a.it.tickerD || a.it.ticker).localeCompare(b.it.tickerD || b.it.ticker));
-    for (const e of evs) lineas.push(`${escH(e.it.tickerD || e.it.ticker)} ${base100(e.cap + e.int)} (${e.cap > 0 ? (e.int > 0 ? "C+I" : "C") : "I"})`);
+    for (const e of evs) lineas.push(`${escH(e.it.tickerD || e.it.ticker)} ${base100(e.cap + e.int)} (${e.cap > 0 ? (e.int > 0 ? "C+I" : "C") : "I"})${e.nominal ? ` <i>vence ${DIAS_SEM[e.nominal.getDay()]} ${pad(e.nominal.getDate())}/${pad(e.nominal.getMonth() + 1)}</i>` : ""}`);
   }
   lineas.push("", `Calendario completo: ${sitio()}/#/calendario`);
   return recortar(lineas.join("\n"), `\n…\nCalendario completo: ${sitio()}/#/calendario`);
@@ -285,7 +298,24 @@ async function riesgoPais() {
   const aNum = (s) => Number(String(s || "").replace(/\./g, "").replace(",", ".").replace("%", ""));
   const v = a ? aNum(a.ultimo) : 0;
   // `variacion` de Ámbito = % contra el cierre anterior ("5,89%")
-  if (v > 0) { const p = a.variacion != null ? aNum(a.variacion) : NaN; return { valor: v, pct: isFinite(p) ? p : null, fecha: a.fecha }; }
+  if (v > 0) {
+    const p = a.variacion != null ? aNum(a.variacion) : NaN;
+    // El valor de Ámbito durante el día es parcial y el cierre lo ajusta más tarde (01/12/2026: el bot
+    // informó 1.008 a la tarde y el cierre quedó en 969). La variación de Ámbito es contra ese cierre
+    // final del día anterior: se busca en su histórico para mostrarlo y que se entienda contra qué compara.
+    let ant = null;
+    try {
+      const f = (d) => d.toLocaleDateString("sv-SE", { timeZone: "America/Argentina/Buenos_Aires" });
+      const r = await fetch(`https://mercados.ambito.com//riesgopais/historico-general/${f(new Date(Date.now() - 15 * 86400000))}/${f(new Date(Date.now() + 86400000))}`,
+        { signal: AbortSignal.timeout(4000), headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36" } });
+      const h = r.ok ? await r.json() : [];
+      const iso = (dmy) => dmy.split("-").reverse().join("-");
+      const hoyA = a.fecha ? iso(a.fecha) : null;
+      const prev = (Array.isArray(h) ? h.slice(1) : []).map((x) => ({ fecha: iso(x[0]), v: aNum(x[1]) })).filter((x) => x.v > 0 && (!hoyA || x.fecha < hoyA)).sort((x, y) => (x.fecha < y.fecha ? 1 : -1))[0];
+      if (prev) ant = prev;
+    } catch {}
+    return { valor: v, pct: isFinite(p) ? p : null, fecha: a.fecha, ant };
+  }
   return jsonExt("https://api.argentinadatos.com/v1/finanzas/indices/riesgo-pais/ultimo");
 }
 
@@ -386,6 +416,15 @@ export async function horaCierreMercado() {
   return e && /^\d{2}:\d{2}/.test(e.horaHasta || "") ? e.horaHasta.slice(0, 5) : null;
 }
 
+// Riesgo país del día = valor parcial (Ámbito fija el cierre más tarde, y puede cambiar mucho: 01/12/2026
+// el bot dio 1.008 a las 18 y cerró 969). Si la fecha del dato es anterior a hoy, es un cierre.
+function etiquetaRP(rp) {
+  if (!rp || !rp.fecha) return "";
+  const f = /^\d{2}-\d{2}-\d{4}$/.test(rp.fecha) ? rp.fecha.split("-").reverse().join("-") : String(rp.fecha).slice(0, 10);
+  if (f === hoyAR()) return ` <i>(parcial, ${new Date().toLocaleTimeString("sv-SE", { timeZone: "America/Argentina/Buenos_Aires" }).slice(0, 5)})</i>`;
+  return ` <i>(cierre del ${f.slice(8, 10)}/${f.slice(5, 7)})</i>`;
+}
+
 export async function textoMercado(titulo = "📈 <b>Mercado</b>", store = null) {
   const [{ mep, ccl }, fx, rp, cau, { items }, quotes] = await Promise.all([dolaresBolsa(), a3500(), riesgoPais(), cauciones(store).catch(() => ({})), universo(), cotizaciones()]);
   const brecha = (a, b) => (a > 0 && b > 0 ? `brecha ${num((a / b - 1) * 100, 1)}%` : "");
@@ -394,8 +433,8 @@ export async function textoMercado(titulo = "📈 <b>Mercado</b>", store = null)
     lin("MEP", mep, fx && mep ? `${brecha(mep.valor, fx.valor)} con el oficial` : ""),
     lin("CCL", ccl, mep && ccl ? `${brecha(ccl.valor, mep.valor)} con el MEP` : ""),
     fx ? `Oficial A3500 $ ${num(fx.valor)}${signo(varPct(fx.valor, fx.ant))}${fx.fecha !== hoyAR() ? ` <i>(del ${fx.fecha.slice(8, 10)}/${fx.fecha.slice(5, 7)})</i>` : ""}` : "Oficial A3500 —",
-    `Riesgo país: ${rp && rp.valor > 0 ? `<b>${num(Number(rp.valor), 0)}</b> pb${rp.pct != null && isFinite(rp.pct)
-      ? ` (${rp.pct >= 0 ? "+" : ""}${num(rp.pct, 1)}%, ${(() => { const d = Math.round(rp.valor - rp.valor / (1 + rp.pct / 100)); return `${d >= 0 ? "+" : ""}${d} pb`; })()})` : ""}` : "—"}`,
+    `Riesgo país${etiquetaRP(rp)}: ${rp && rp.valor > 0 ? `<b>${num(Number(rp.valor), 0)}</b> pb${rp.pct != null && isFinite(rp.pct)
+      ? ` (${rp.pct >= 0 ? "+" : ""}${num(rp.pct, 1)}%, ${(() => { const d = Math.round(rp.valor - rp.valor / (1 + rp.pct / 100)); return `${d >= 0 ? "+" : ""}${d} pb`; })()}${rp.ant ? ` vs cierre del ${rp.ant.fecha.slice(8, 10)}/${rp.ant.fecha.slice(5, 7)}: ${num(rp.ant.v, 0)}` : ""})` : ""}` : "—"}`,
     "", "<b>Cauciones</b> <i>(BYMA, TNA)</i>", lineaCaucion("Pesos", cau.pesos), lineaCaucion("Dólares", cau.dolares)];
   // ON hard dollar con operaciones hoy en su ticker D
   const movs = [];
@@ -412,6 +451,53 @@ export async function textoMercado(titulo = "📈 <b>Mercado</b>", store = null)
     lineas.push("", `<i>${movs.length} ON operadas hoy en dólares.</i>`);
   } else lineas.push("", "<i>Todavía no hay suficientes ON operadas hoy.</i>");
   return lineas.join("\n");
+}
+
+/* ------------------------- tenencia (cierre de Fabricio) ------------------------- */
+// Pedido de Fabricio 11/12/2026: el cierre del día que le llega por privado lista su portafolio con el
+// resultado del día. El portafolio es el de su cuenta del sitio (store de cuentas, u/<usuario>/portafolio
+// = { rev, data: { ticker: [{ fecha, precio, nominales }] } }, precios por 100 VN en USD) y llega por el
+// kv que la función bot-cierre ya le pasa a textoCierre. Precio = último del ticker D (data912, si no
+// BYMA), como /TICKER; resultado del día = nominales × (precio − cierre anterior), con el cierre anterior
+// sacado de la variación del día. No se muestra resultado contra el costo: sin los cupones y amortizaciones
+// cobrados engaña en los bonos que amortizan (eso está en Mi Portafolio del sitio).
+const USUARIO_PORTAFOLIO = process.env.BOT_PORTAFOLIO_USUARIO || "fabricio264";
+export async function textoTenencia(kv, usuario = USUARIO_PORTAFOLIO) {
+  if (!kv) return "";
+  const doc = await kv.get(`u/${usuario}/portafolio`);
+  const p = (doc && doc.data) || {};
+  const claves = Object.keys(p).filter((k) => Array.isArray(p[k]) && p[k].length);
+  if (!claves.length) return "💼 Portafolio: sin tenencias cargadas.";
+  const { items } = await universo();
+  const filas = [];
+  let valor = 0, dia = 0, ant = 0, costo = 0, costoValuado = 0, sinPrecio = 0;
+  for (const k of claves) {
+    const it = findInstrument(k, items);
+    const nom = p[k].reduce((a, l) => a + (Number(l.nominales) || 0), 0);
+    const cst = p[k].reduce((a, l) => a + (Number(l.nominales) || 0) * (Number(l.precio) || 0) / 100, 0);
+    costo += cst;
+    const tk = (it && (it.tickerD || it.ticker)) || k;
+    let px = null, pct = null;
+    if (it) {
+      try {
+        const m = await metricas(it, it.tickerD);
+        if (m.qD && m.qD.last > 0) {
+          px = m.qD.last;
+          if (it.dolarLinked) { const fx = await getA3500().catch(() => null); px = fx && fx.valor > 0 ? px / fx.valor : null; }
+          if (m.qD.tipo === "operado" && m.qD.pct != null && isFinite(m.qD.pct)) pct = m.qD.pct;
+        }
+      } catch {}
+    }
+    if (!(px > 0)) { sinPrecio++; filas.push(`${escH(tk)} ${num(nom, 0)} VN · <i>sin precio</i>`); continue; }
+    const v = nom * px / 100, va = pct != null ? v / (1 + pct / 100) : v;
+    valor += v; ant += va; dia += v - va; costoValuado += cst;
+    const sg = (x) => (x >= 0 ? "+" : "−") + num(Math.abs(x));
+    filas.push(`${escH(tk)} ${num(nom, 0)} VN · ${num(px)}${pct != null ? ` (${pct >= 0 ? "+" : ""}${num(pct)}%)` : " <i>(sin operar hoy)</i>"} · US$ ${num(v)}${pct != null ? ` · día ${sg(v - va)}` : ""}`);
+  }
+  const sg = (x) => (x >= 0 ? "+" : "−") + num(Math.abs(x));
+  const pctDia = ant > 0 ? (dia / ant) * 100 : null;
+  return [`💼 <b>Tu portafolio</b> <i>(USD, precio por 100 VN)</i>`, ...filas,
+    `<b>Total US$ ${num(valor)}</b> · día <b>${sg(dia)}</b>${pctDia != null ? ` (${pctDia >= 0 ? "+" : ""}${num(pctDia)}%)` : ""}${sinPrecio ? ` · ${sinPrecio} sin precio` : ""}`].join("\n");
 }
 
 /* --------------------------------- alertas --------------------------------- */

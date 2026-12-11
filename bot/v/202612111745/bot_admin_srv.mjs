@@ -8,7 +8,7 @@
 // Todo vive en el store "visitas" (valores string): `bot/alertas` = JSON [...], y una clave por consulta
 // `q/AAAA-MM-DD/<donde>/<comando>/<arg>/<hora><azar>` (contar = listar, sin carreras al escribir).
 
-import { valorDe, escH, num } from "./bot_srv.mjs";
+import { valorDe, escH, num, textoTenencia } from "./bot_srv.mjs";
 import { diaAR } from "./visitas_srv.mjs";
 import { enviarTelegram } from "./telegram_srv.mjs";
 
@@ -118,12 +118,13 @@ export async function textoUso(store, n = 1) {
 export async function textoCierre(store, kv) {
   const { textoOps } = await import("./seguimiento_srv.mjs");
   const { contarPorDia } = await import("./visitas_srv.mjs");
-  const [ops, alertas, uso, visitas] = await Promise.all([
+  const [ops, alertas, uso, visitas, tenencia] = await Promise.all([
     textoOps(kv).catch((e) => `📌 Operaciones: error (${escH(e.message)})`),
     leerAlertas(store),
     textoUso(store, 1),
     contarPorDia(store),
+    textoTenencia(kv).catch((e) => `💼 Portafolio: error (${escH(e.message)})`),
   ]);
   const al = alertas.length ? `🔔 ${alertas.length} alerta${alertas.length > 1 ? "s" : ""} activa${alertas.length > 1 ? "s" : ""}: ${alertas.map((x) => escH(descr(x))).join(" · ")}` : "🔔 Sin alertas activas.";
-  return [`🌇 <b>Cierre del día</b>`, "", ops, "", al, "", `👥 Visitantes únicos hoy: <b>${visitas[diaAR()] || 0}</b>`, uso].join("\n");
+  return [`🌇 <b>Cierre del día</b>`, "", ...(tenencia ? [tenencia, ""] : []), ops, "", al, "", `👥 Visitantes únicos hoy: <b>${visitas[diaAR()] || 0}</b>`, uso].join("\n");
 }

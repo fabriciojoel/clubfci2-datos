@@ -1,27 +1,27 @@
 {
- "version": "202612021801",
+ "version": "202612111745",
  "api": 1,
  "archivos": {
   "bot_api.mjs": "f4f6bef06be7a854ec304ca6f6042ca4e5d5130680cd3ee3f3e0dfaf611b851f",
-  "bot_version.mjs": "1b8203206bc8ff96c9c719431e270666196517e07372197e8510c0e92a77caaf",
+  "bot_version.mjs": "a41cc6b48bf061859931cc09c0d5d7515b2d803a8a589b947ad36d985276605d",
   "bot_webhook.mjs": "bf4d4ac70490ef7dfa75078d6f4519c4086ba306e9189787738d96fdbcca90bc",
   "telegram_srv.mjs": "d77a931f8423c09f91aa74f9490e281200497cf5153f15cb9c98e86ae8f698da",
   "visitas_srv.mjs": "f19581d0ad55ec01684964f5ba0c14369f02bfa327a417618fbfefedfe1d1be1",
-  "bot_srv.mjs": "152c878a14d572198f94612ea8214f9a041c170b4924103c8733f65840e8d41d",
+  "bot_srv.mjs": "cdaab094c84f8c25efce6f64fa033b7bcb6eb2b8986987d2d3bf1e8eda3a91d6",
   "js/data.mjs": "c019c5ec5a60d6b5522a5952dc4ee3b980d717edb88341119d66f3c93c3c150e",
   "js/fuente.mjs": "fb629c50bf2144ade474bba9e4562eadde596d1e723f06f44846b0d6f09440bf",
   "js/config.mjs": "efd6f36f1bc4cb3b61abac5b26c8a4ef89cf62ff426ef421c3cfdd605e01be66",
   "js/flujo.mjs": "21692638b330785b09fd176e5d971571ca89431cddfcbce4412b38074b8721ad",
-  "js/finance.mjs": "557490fd597c6e9bbf6ab4efa9a56963ab46a5a2bb26e15edcd36456d4325150",
+  "js/finance.mjs": "3e9dbcafd7f27d1502d7de4f2bfbed1442d585cb2768dbb61e4f570fd57c149a",
   "js/market.mjs": "0559abb5cac7264a62e55697c53ab4fd52fe052a391111607d411d4f6cea3f7d",
   "js/emisores.mjs": "c1fb66645bb8c16b92c55124933b6542616bc64a6b11a3c3b4baa9953ee74090",
   "js/niveles.mjs": "0a7558571093c067dbff1d23751ccdc9cadd01912eaa43686f03860746c0f501",
-  "js/metodologia.mjs": "87ecc198da60f3fd13cae7641c9abe4cb48146548ef1368efba3b90b55f44fec",
+  "js/metodologia.mjs": "322e550437fa53eecc5aed48ba9014dd129081d3fe4211b2ac6dca3cbc2f2927",
   "js/sectores.mjs": "ee0fe9726a26c8f237614b1222b9474bb120c7bbe4e30dc8d092583167bb1446",
   "js/liquidez_datos.mjs": "37df60912a75a1bdb4b63536414264d7b5413406726bcc51d81f0f362bac0100",
-  "bot_admin_srv.mjs": "ba406c65d47b03e2152e24a82217dae312c6a0cb9b8fae3d27df0c4edee5dd04",
+  "bot_admin_srv.mjs": "e72191facab976f5eca3f343f7d7f278b2d4d8f93da396255bdaefb5fe3a8c06",
   "seguimiento_srv.mjs": "064d599aaf0b39ba95de806c9bc6445bfd36d34dd31b81a13e2a5696d0a73ec2"
  },
- "generado": "2026-12-02T21:01:29.138Z",
- "firma": "d82f67f1a76b3601a20ffcfb479d31133cbe47352bd6d3bbb26fbb3f69004cd9"
+ "generado": "2026-12-11T20:45:39.679Z",
+ "firma": "3d90d2ac36f5c93bf964141355c382fd9f3e828bf85809629d0f304116d69fa7"
 }
