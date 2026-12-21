@@ -1,8 +1,8 @@
 {
- "version": "202612211420",
+ "version": "202612211449",
  "api": 1,
  "archivos": {
-  "js/app.js": "783e3bee2ac63d3d518257ecc93b69237a11aed9e3f867459f5680be334836f8",
+  "js/app.js": "bc41b78c11338fd7b68867614c1c6188f5f3e10d0e8c72d002c02102e5bb0bab",
   "js/calendario.js": "d067cc30a63c90105b03acf248818d5e08477de784e4bb4c14da7ccef8b5d6b2",
   "js/calificaciones.js": "ba8435c50cb770cfac79f36f57337adf40ffe53c84241776dc8e4707cb05576d",
   "js/config.js": "cfb8b938db3d9304e3871d49029459eeb9a85df60c03121bbcfea2aafc39add2",
@@ -21,10 +21,10 @@
   "js/liquidez_datos.js": "d0f9d0f559115ea88cade6baa050c59a03d4f113a6cdc9f566da22d360e9bb67",
   "js/liquidez_metodo.js": "56228fa61229def2adf0881e79b7b555417f25700100d2afdc3738bafa063c59",
   "js/market.js": "663f5d57db035d583037445cb9f2961ec34d5e3d539b959bbd7469ba57719d15",
-  "js/metodologia.js": "b6ec1b0ea6a692242ada7b2a4dd42b957df233235d1ebb4ec600732c45f951bb",
+  "js/metodologia.js": "54c5c8b1a1137580ba0f650cb45b4cdf52822cffc6938e4a385152a661e7a675",
   "js/niveles.js": "4b2f2eefc5bc41cbc228afdc88d488b3d1ef200fb78e51da3c4a7f541ea460d1",
-  "js/operaciones.js": "fe432c4fb74e0e76077bffe0c1f69f6d8f8789d9e813b06bc4d486447a5e3724",
-  "js/portatotal.js": "7e748fd1ac8821460517d4397d132427c37e8665bfc40cacfc9352bd251aa5ee",
+  "js/operaciones.js": "1d8090241c593ac2f672e40ba86636f9ce8b11e4737c693ab1dd5599170af99a",
+  "js/portatotal.js": "6880d691fb9e6d964f6bc005b856c26faf822fc62bab48548012aca7158fc680",
   "js/riesgopais.js": "ae0d6122af17f5af32c94eea8ef661cb46fea557639d0a17f361216135f8006d",
   "js/riesgopais_calc.js": "3f9cc664bd87d781d9d9de9b4ce8e470f225dcee47b6b9e585e22f96f5b55bc9",
   "js/sectores.js": "95b97cc7d54657d236c67333f80e767657a2cff7af0824ca735553b284987828",
@@ -32,6 +32,6 @@
   "js/soberanos.js": "d4dc54eef74174edc239efcf3996ad9767c0606904da20376c377a383a86148e",
   "css/styles.css": "60067552b0a380aeafed47e2a4982abb7eb35bb8822818f8010ec47ac16711bd"
  },
- "generado": "2026-12-21T17:20:58.433Z",
- "firma": "ca6fb001554415e3addf30fcaa81af8f258a62b9de44fc2e5c24e1f99d09c56ca485db07f4e4aacd17f772b8b3d002cfe22016dba635c8c1d794a3b0d6e2bd5e"
+ "generado": "2026-12-21T17:49:33.588Z",
+ "firma": "db2a8eac723dbe637dc3ec154c74378e0a8cee54f6631add6e60a746e1c517603b943aa5a2bf52da3f77ca5114041b8d1f26f2b5719c386e45ae53f8a06e3aae"
 }
